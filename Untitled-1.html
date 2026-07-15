@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page d'actualités</title>
+    <style>
+        /* Quelques styles de base pour que ce soit joli et lisible d'entrée */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        header {
+            background-color: #002b49;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #004b75;
+            padding: 10px;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+            gap: 20px;
+        }
+        main {
+            flex: 3;
+            min-width: 300px;
+        }
+        article {
+            background: #fff;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        article img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin-top: 10px;
+        }
+        aside {
+            flex: 1;
+            min-width: 250px;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            height: fit-content;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        form input[type="email"] {
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        form button {
+            background-color: #002b49;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        form button:hover {
+            background-color: #004b75;
+        }
+        footer {
+            background-color: #002b49;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ActuGABON - Votre Portail d'Information</h1>
+    </header>
+
+    <nav aria-label="Menu de navigation principal">
+        <ul>
+            <li><a href="#">Accueil</a></li>
+            <li><a href="#">Politique</a></li>
+            <li><a href="#">Économie</a></li>
+            <li><a href="#">Technologie</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <main>
+            
+            <article>
+                <h2>Lancement de la nouvelle fibre optique à Libreville</h2>
+                <p><small>Publié le <time datetime="2026-07-14">14 Juillet 2026</time></small></p>
+                <img src="https://picsum.photos/id/1/600/300" alt="Réseau de fibre optique en cours d'installation">
+                <p>La connectivité internet s'améliore dans la capitale avec le déploiement d'une nouvelle infrastructure haut débit pour les entreprises et les foyers.</p>
+                <a href="#">Lire la suite de l'article sur la fibre optique</a>
+            </article>
+
+            <article>
+                <h2>Transition énergétique : Les nouveaux projets solaires</h2>
+                <p><small>Publié le <time datetime="2026-07-12">12 Juillet 2026</time></small></p>
+                <img src="https://picsum.photos/id/10/600/300" alt="Panneaux solaires sous un ciel bleu">
+                <p>De nouvelles centrales solaires vont être construites d'ici la fin de l'année pour favoriser l'accès à une énergie propre et durable dans toutes les provinces.</p>
+                <a href="#">Lire la suite sur les projets solaires</a>
+            </article>
+
+            <article>
+                <h2>L'entrepreneuriat numérique en plein essor chez les jeunes</h2>
+                <p><small>Publié le <time datetime="2026-07-10">10 Juillet 2026</time></small></p>
+                <img src="https://picsum.photos/id/48/600/300" alt="Jeune développeur travaillant sur un ordinateur portable">
+                <p>De nombreuses start-ups locales se lancent dans le développement d'applications mobiles et web pour résoudre les problématiques du quotidien.</p>
+                <a href="#">Lire la suite sur l'entrepreneuriat numérique</a>
+            </article>
+
+        </main>
+
+        <aside>
+            <h3>S'abonner à la Newsletter</h3>
+            <p>Recevez nos derniers articles directement dans votre boîte mail.</p>
+            
+            <form action="#" method="POST">
+                <label for="email">Votre adresse e-mail :</label>
+                <input type="email" id="email" name="email" placeholder="exemple@domaine.com" required>
+                
+                <label>
+                    <input type="checkbox" name="rgpd" required>
+                    J'accepte de recevoir vos e-mails hebdomadaires.
+                </label>
+                
+                <button type="submit">S'abonner</button>
+            </form>
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 ActuGABON. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
